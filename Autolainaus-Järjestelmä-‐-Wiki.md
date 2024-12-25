@@ -157,3 +157,5 @@ Dokumentaatio: Katso lisäohjeita projektin GitHub-sivulta.
 Tuki: Ota yhteyttä ylläpitäjätiimiin ongelmatilanteissa.
 
 Kiitos, että käytät Autolainaus-järjestelmää!
+
+![autolainaus-wiki_page-0001](https://github.com/user-attachments/assets/3657326b-b4de-4b37-8234-7a37aae5dbb2)
