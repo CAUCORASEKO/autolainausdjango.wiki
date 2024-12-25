@@ -40,6 +40,9 @@ Syötä käyttäjänimi ja salasana.
 
 Paina "Kirjaudu".
 
+![Captura de pantalla 2024-12-25 a las 9 16 42](https://github.com/user-attachments/assets/ffc8df71-ae81-4768-b63b-b7891ab340d7)
+
+
 ### 3.2 Ajoneuvojen hallinta
 
 Ajoneuvon lisäys
@@ -76,6 +79,9 @@ Paina "Poista".
 
 Tällä toiminnolla voit poistaa ajoneuvon, joka ei ole enää käytettävissä, esimerkiksi jos ajoneuvo ei ole enää saatavilla autotallissa.
 
+![Captura de pantalla 2024-12-25 a las 9 18 05](https://github.com/user-attachments/assets/94090ccb-4ba4-4b6d-b237-cc7a5542d709)
+
+
 ### 3.3 Lainauksen hallinta
 
 Lainauksen luominen
@@ -108,6 +114,15 @@ Täytä palautuksen tiedot.
 
 Paina "Palauta".
 
+![Captura de pantalla 2024-12-25 a las 9 19 26](https://github.com/user-attachments/assets/cc3fa8b5-ae7f-4939-958c-ff6d7f435dab)
+
+
+
+![Captura de pantalla 2024-12-25 a las 9 23 24](https://github.com/user-attachments/assets/3dbeae77-45af-4ac6-b4d1-f00be320c331)
+
+
+
+
 ### 3.4 Viivakoodien käyttö
 
 Jokainen laina generoi yksilöllisen viivakoodin.
@@ -116,46 +131,8 @@ Viivakoodi sisältää lainaustiedot nopeaa käsittelyä varten.
 
 Voit tulostaa viivakoodin lainauksen luomisen yhteydessä.
 
-## 4. Järjestelmän ylläpito
 
-### 4.1 Käyttäjäoikeudet
+![Captura de pantalla 2024-12-25 a las 9 25 52](https://github.com/user-attachments/assets/73226bd3-86ff-451d-8fb3-8c1e8192fad6)
 
-Ylläpitäjä voi luoda uusia käyttäjiä ja hallita nykyisiä käyttäjäoikeuksia.
 
-Käyttäjäoikeudet määrittelevät, kuka voi muokata ajoneuvoja tai luoda lainauksia.
 
-### 4.2 Tietojen varmuuskopiointi
-
-Suositellaan varmuuskopioimaan tietokanta säännöllisesti.
-
-Voit käyttää MySQL-dump-työkalua tai kolmannen osapuolen ohjelmistoja.
-
-## 5. Yleisiä ongelmia ja ratkaisuja
-
-Ongelma: En pääse kirjautumaan
-
-Tarkista käyttäjänimi ja salasana.
-
-Ota yhteyttä ylläpitäjään, jos salasana on unohtunut.
-
-Ongelma: Viivakoodia ei voi tulostaa
-
-Tarkista tulostimen yhteys ja toiminta.
-
-Varmista, että selaimessa on sallittu tulostaminen.
-
-Ongelma: Ajoneuvoa ei voi lisätä
-
-Varmista, että kaikki pakolliset kentät on täytetty.
-
-Tarkista, onko rekisterinumero jo käytössä.
-
-## 6. Lisätiedot ja tuki
-
-Dokumentaatio: Katso lisäohjeita projektin GitHub-sivulta.
-
-Tuki: Ota yhteyttä ylläpitäjätiimiin ongelmatilanteissa.
-
-Kiitos, että käytät Autolainaus-järjestelmää!
-
-![autolainaus-wiki_page-0001](https://github.com/user-attachments/assets/3657326b-b4de-4b37-8234-7a37aae5dbb2)
